@@ -76,7 +76,7 @@
 
 # 수강생 상태 수정 API
 
-**1. URL** : `GET /api/students/{id}`  
+**1. URL** : `PUT /api/students/{id}`  
 **2. 헤더** : `Authorization: Bearer {accessToken}`  
 **3. 경로 파라미터** : `id (number): 수강생 ID`   
 **4. 요청 body** :   
